@@ -1,0 +1,14 @@
+{
+ "1": {
+  "segs": [[263.55, 268.62, null], [221.23, 232.69, null], [411.29, 427.7, null], [427.86, 439.6, null]],
+  "title": "2 KM FROM THE SEA.",
+  "sub": "Whyalla, South Australia · 1941–1987",
+  "lines": [["2 KM FROM", "EEE7D8"], ["THE SEA.", "E3B653"]]
+ },
+ "2": {
+  "segs": [[0.0, 50.0, null]],
+  "title": "IT WON'T RESTART.",
+  "sub": "Whyalla, South Australia · 1965–2026",
+  "lines": [["IT WON'T", "EEE7D8"], ["RESTART.", "E3B653"]]
+ }
+}
