@@ -43,7 +43,7 @@ TY = lambda lines, img=None, tag=None, **k: dict(type='type', lines=lines, img=i
 WN = lambda a, b, **k: dict(type='winder', **{'from': a, 'to': b}, **k)
 VCARD_IMG = {'b13': 'c_mine3', 'c09': 'c_ghost1', 'd08': 's_b7359670_3', 'e05': 's_b2239949_1', 'z04': 'c_ghost3'}
 # chapter → (kicker, title, year, place line, winder from, to, overwind)
-CH = {'now': ('START AT THE BOTTOM · 1 OF 5', 'The deepest hole', 'NOW', 'GWALIA · THE MINE TODAY', 2004, 2026, 0),
+CH = {'now': ('AT THE BOTTOM · 1 OF 5', 'The deepest hole', 'NOW', 'GWALIA · THE MINE TODAY', 2004, 2026, 0),
       'y04': ('WINDING BACK · 2 OF 5', 'Gold sold before it was dug', '2004', 'THE COMPANY · THE COURT', 2026, 2004, 0),
       'y81': ('WINDING BACK · 3 OF 5', 'The name comes back', '1981', 'THE OPEN PIT · THE MUSEUM', 2004, 1981, 0),
       'y63': ('WINDING BACK · 4 OF 5', 'Three weeks', '1963', 'THE CLOSURE', 1981, 1963, 1),
@@ -75,7 +75,7 @@ S = {
  'a09': [(0, H('c_hoover2', "The old mine manager's house · photo 2018", z=[1.0, 1.08])), (.5, H('c_hoover9', "The mine manager's house, now a B&B · photo 2018", z=[1.0, 1.08]))],
  'a10': [(0, H('c_mine4', 'The Gwalia pit · photo 2018', z=[1.06, 1.14])), (.5, H('c_ghost6', GW, z=[1.0, 1.08], items=[ST('WHO WENT BROKE?', at=-.45, x=1480, y=190, s=60)]))],
  # ── 2004 ──
- 'b01': H('c_mine3', 'The Gwalia open pit, dug from 1983 · photo 2018', z=[1.0, 1.1], items=[ST('3RD-LARGEST GOLD PRODUCER', at=-.45, x=1440, y=190, s=50)]),
+ 'b01': [(0, H('c_stb1', 'The mine office at Gwalia · photo 2018', z=[1.0, 1.08])), (.45, H('c_mine3', 'The Gwalia open pit, dug from 1983 · photo 2018', z=[1.0, 1.1], items=[ST('3RD-LARGEST GOLD PRODUCER', at=.1, x=1440, y=190, s=50)]))],
  'b02': TY(['TANTALUM', "OVER HALF THE WORLD'S", 'PRODUCTION'], img='c_mine2', tag='SONS OF GWALIA · WIKIPEDIA', hl=0, s=80, at=.3),
  'b03': TY(['PETER LALOR', 'CHRIS LALOR'], img='c_stb1', tag='FOUNDERS, SONS OF GWALIA NL', hl=-1, at=.6, step=.5, items=[ST('EARLY 2004 · STEPPED BACK', at=-.5, x=960, y=860, s=48, rot=-2)]),
  'b04': dict(type='sacks', mode='one'),
@@ -88,7 +88,7 @@ S = {
  'b11': dict(type='queue', mode='move', back=0, mvAt=-.3),
  'b12': dict(type='queue', mode='court'),
  'b14': TY(['SONS OF GWALIA', 'v MARGARETIC'], img='c_mine1', tag='[2007] HCA 1', hl=1, at=.2, step=.5),
- 'b15': [(0, H('c_stb3', "St Barbara's Leonora Operations, Gwalia · photo 2018", z=[1.0, 1.08], items=[ST('MARCH 2005 · $38 MILLION', at=-.3, x=1440, y=190, s=52)])),
+ 'b15': [(0, H('c_ghost7', GW, z=[1.0, 1.08])), (.22, H('c_stb3', "St Barbara's Leonora Operations, Gwalia · photo 2018", z=[1.0, 1.08], items=[ST('MARCH 2005 · $38 MILLION', at=.2, x=1440, y=190, s=52)])),
          (.52, TY(['2009', 'ERNST & YOUNG', '$125 MILLION'], img='c_stb1', tag='SETTLEMENT, 4 SEPTEMBER 2009', hl=2, s=86, at=.1, step=.45))],
  'b16': [(0, H('c_ghost8', 'An old piano in a Gwalia cottage · photo 2018', z=[1.0, 1.1])), (.5, H('c_ghost9', GW, z=[1.0, 1.08]))],
  'b17': [(0, H('c_ghost2', GW, z=[1.0, 1.1])), (.5, H('c_museum1', 'The headframe and the museum · photo 2018', z=[1.0, 1.08], items=[ST('WHY THE NAME?', at=-.45, x=1480, y=190, s=60)]))],
@@ -126,12 +126,12 @@ S = {
  'e02': TY(['GWALIA', 'AN OLD NAME FOR WALES'], img='s_b2239949_1', hl=0, at=.1, step=.5, s=96),
  'e03': dict(type='map', view='wa', mode='albany'),
  'e04': TY(['WANTED: AT LEAST 35', 'SENT: 22'], img='s_b4540252_1', tag='STANFORD MAGAZINE, MARCH 2000', hl=1, at=.2, step=1.6),
- 'e06': [(0, TY(['HERBERT HOOVER'], img='s_b7400567_1', at=.1, s=110)), (.32, P('s_b7400567_1', 'Sons of Gwalia mine · October 1903', items=[ST('NOV 1897 · CONTROL', at=.1, x=1520, y=170, s=52), ST('1 MAY 1898', at=-.45, x=1520, y=280, s=60, seed=2)]))],
+ 'e06': [(0, TY(['HERBERT HOOVER'], img='s_b7400567_1', at=.1, s=110)), (.3, P('s_b7400567_1', 'Sons of Gwalia mine · October 1903', items=[ST('NOV 1897 · CONTROL', at=.1, x=1520, y=170, s=52)])), (.64, P('s_b7400569_1', 'Sons of Gwalia Mine staff · October 1903', items=[ST('1 MAY 1898', at=.1, x=1520, y=170, s=60, seed=2)]))],
  'e07': [(0, P('s_b1965030_1', "Peter Fullwood's shift, Sons of Gwalia · October 1901")), (.55, P('s_b7400568_1', "The manager's house · October 1903"))],
  'e08': [(0, P('s_b7400570_1', 'Moving a building by horses, Gwalia · 1903', items=[ST('END OF 1898 · CHINA', at=.2, x=1500, y=170, s=52)])),
          (.5, P('s_b7400677_1', 'Horses pulling railway carts, Sons of Gwalia · 1903', items=[ST('1928 · PRESIDENT', at=-.4, x=1520, y=170, s=60)]))],
  'e09': [(0, P('s_b6578174_2', 'The Leonora–Gwalia electric tram · c.1908')), (.32, P('s_b7356812_1', 'A house in Manning Street, Gwalia · 1931')), (.64, P('s_b7359658_2', 'Gwalia State School · c.1948'))],
- 'e10': P('s_b2358323_1', 'The State Hotel, Gwalia · early 1900s', items=[PUB('1903', 'A GOVERNMENT PUB', .4)]),
+ 'e10': [(0, P('s_b2358323_1', 'The State Hotel, Gwalia · early 1900s', items=[PUB('1903', 'A GOVERNMENT PUB', .4)])), (.5, H('c_hotel11', 'The State Hotel staircase · photo 2018', z=[1.0, 1.08], fy=.4))],
  'e11': [(0, H('c_hotel2', 'The State Hotel · photo 2018', z=[1.0, 1.08], items=[PUB('1919', 'THE BEER STRIKE', .2)])), (.52, P('s_b7359645_1', 'At a Gwalia and Leonora football match · 1930'))],
  'e12': [(0, P('s_b2213393_1', 'Sons of Gwalia mine · c.1910–1920', items=[ST('DEEPEST IN WA · 1919', at=.1, x=1500, y=170, s=52)])), (.45, P('s_b4393858_1', 'Sons of Gwalia gold mine · 1927', items=[ST('FIRE · 1921', at=.1, x=1560, y=170, s=60, c=RED)]))],
  'e13': [(0, P('s_b1924396_1', 'Jack Cosstick and Tony Betteni, rock drilling · c.1931')), (.5, P('s_b2073992_1', 'Gwalia Soccer Club · 1950'))],
@@ -140,8 +140,8 @@ S = {
  'e16': [(0, P('s_b7400567_3', 'Sons of Gwalia mine · October 1903')), (.5, H('c_mine4', 'The same ground, now · photo 2018', z=[1.0, 1.1]))],
  # ── close ──
  'z01': WN(1898, 2026, wAt=.3, wDur=-.92, notes=[[1903, 'THE STATE HOTEL', '1903'], [1919, 'THE BEER STRIKE', '1919'], [1963, 'THE WHISTLE · THE TRAINS', 'DECEMBER 1963'], [1972, 'THE REIDS · THE BULLDOZERS', '1970s'], [2004, 'THE COMPANY · THE COURT', '2004–2007']]),
- 'z02': [(0, H('c_ghost5', GW, z=[1.0, 1.08])), (.55, H('c_mine3', 'The Gwalia pit · photo 2018', z=[1.06, 1.14], items=[ST('NEW GOLD IN THE OLD LEVELS', at=-.45, x=1440, y=190, s=48)]))],
- 'z03': [(0, H('c_ghost1', 'A tin cottage, Gwalia · photo 2018', z=[1.0, 1.08], items=[ST('2025 · THE STORM', at=.2, x=1500, y=190, s=56)])), (.55, H('c_ghost10', GW, z=[1.0, 1.08], items=[ST('$2,000 · 99 YEARS', at=-.3, x=1500, y=190, s=60)]))],
+ 'z02': [(0, H('c_ghost5', GW, z=[1.0, 1.08])), (.33, H('c_mine1', 'The pit beside the old town · photo 2018', z=[1.0, 1.08])), (.66, H('c_mine3', 'The Gwalia pit · photo 2018', z=[1.06, 1.14], items=[ST('NEW GOLD IN THE OLD LEVELS', at=-.45, x=1440, y=190, s=48)]))],
+ 'z03': [(0, H('c_ghost1', 'A tin cottage, Gwalia · photo 2018', z=[1.0, 1.08], items=[ST('2025 · THE STORM', at=.2, x=1500, y=190, s=56)])), (.36, H('c_ghost10', GW, z=[1.0, 1.08], items=[ST('$2,000 · 99 YEARS', at=-.3, x=1500, y=190, s=60)])), (.7, H('c_ghost4', GW, z=[1.0, 1.08]))],
  'z05': dict(type='tin', mode='lit', litAt=.15),
  'z06': [(0, H('c_station2', 'The old railway at Gwalia · photo 2018', z=[1.0, 1.08], fy=.6)), (.5, P('s_b7359670_3', 'Gwalia, viewed from the railway · c.1930'))],
  'z07': dict(type='map', view='aus', mode='next', on=.25, dur=3.6, items=[ST('NEXT · LITHGOW, NSW', at=-.4, x=1500, y=190, s=56)]),

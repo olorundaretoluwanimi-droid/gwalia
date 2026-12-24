@@ -1,59 +1,50 @@
-# Works Town · Episode 5 · Whyalla — upload text
+# Works Town · Episode 6 · Gwalia — upload text
 
-**Title:** This Australian Town's Furnace Burned for 60 Years. Then It Stopped.
-**Fallback title** (only after the thumbnail test ends, if click rate < 4%): What Happened to Whyalla? The Steel Town's Last Furnace
-**Thumbnails:** test & compare **A** (`thumbs/out/thumb_A.jpg`, IT WON'T / RESTART.) against **B** (`thumb_B.jpg`, ONE DEAL / BUILT IT.). Upload A first. **C** (`thumb_C.jpg`) is the reserve and the Short 1 cover.
+**Title:** This Australian Ghost Town's Name Went Bust for $800 Million
+**Fallback title** (only after the thumbnail test ends, if click rate < 4%): What Happened to Gwalia? The Ghost Town and the Gold Company
+**Thumbnails:** test & compare **A** (`thumbs/out/thumb_A.jpg`, EMPTY IN / 3 WEEKS., tag 1963) against **B** (`thumb_B.jpg`, STILL / DIGGING., tag 2 KM, the Gwalia pit). Upload A first, and keep the title fixed while the test runs. **C** (`thumb_C.jpg`, SAVED FROM / BULLDOZERS., tag 1972) is the reserve.
 
 ## Description
 
-Whyalla steelworks, South Australia: the blast furnace BHP lit in 1965 went cold for good on 14 September 2026. It was built because of one deal, a 1958 agreement between a state and a company that is still law, and right now that deal is being renegotiated with a new buyer. This is the story of the company town of Whyalla, told through the five promises made to it: ship the ore, build the ships, build a steelworks, save the town, make steel again.
+Gwalia, Western Australia: a gold-mining ghost town 4 km south of Leonora, and the town behind Sons of Gwalia, the gold company that collapsed in August 2004 owing more than $800 million. Its mine is still digging, about 2 km down, and Herbert Hoover was its first manager in 1898.
 
-Every photograph is of Whyalla or labelled with where it was taken. Drawings, diagrams and map routes are illustrative and marked on screen.
+Told backwards, from the High Court case Sons of Gwalia v Margaretic (2007) to the town that emptied in under three weeks in December 1963, and back to the mine of "enormous potential" a 22-year-old engineer recommended in 1897.
 
-We acknowledge the Barngarla people, Traditional Owners of the Country in this film, and pay our respects to their Elders, past and present.
+Every photograph is of Gwalia or Leonora and is labelled. Drawings, diagrams and map routes are illustrative and marked on screen.
+
+We acknowledge the Traditional Owners of the Leonora district, and pay our respects to their Elders, past and present.
 
 **Chapters**
-0:00 The Monday the furnace went cold
-1:11 Promise 1: Ship the ore (1901)
-2:47 Promise 2: Build the ships (1941)
-4:31 Promise 3: A steelworks for the ore (1958)
-6:10 1978: The yard closes
-7:34 Promise 4: The town that saved itself (2017)
-8:52 Promise 5: Make steel again (2026)
-10:19 What Whyalla is waiting for
+0:00 Twenty thousand shares
+1:25 Now: the deepest hole
+3:10 2004: gold sold before it was dug
+6:18 1981: the name comes back
+8:24 1963: three weeks
+10:14 1898: enormous potential
+12:45 Back down to now
 
 **Sources**
-SA legislation (Whyalla Steel Works Act 1958; BHP Indenture Act 1937) · KordaMentha / OneSteel Manufacturing press release, 14 Sep 2026 · InDaily (28 Apr, 14–15 Sep 2026) · Prime Minister of Australia, media release, 10 Dec 2026 · Reuters (via Kitco), 10 Dec 2026 · SteelOrbis · Peter Stanley, "Diminishing city: hope, despair and Whyalla", The Conversation, 2017 · Roy Kriegler, Working for the Company (1980) · ABC Australian Story, "The Town that Saved Itself" (2018) · State Library of South Australia · Wikipedia (Whyalla; Whyalla Steelworks; BHP Whyalla Tramway; HMAS Whyalla; Morgan–Whyalla pipeline).
+High Court of Australia, Sons of Gwalia Ltd v Margaretic; ING Investment Management LLC v Margaretic [2007] HCA 1 (31 January 2007) · Shire of Leonora: A Brief History of Gwalia and the Sons of Gwalia Mine; 1930–1963; A Brief History of Gwalia Museum · Gwalia Museum: Boom to Bust; History of the museum · Heritage Council of WA (inHerit): State Hotel (fmr) · ABC News: 20 Nov 2018 (Rhiannon Stevens); 22 Apr 2019 (Jarrod Lucas); 17 Sep 2022 and 25 Mar 2023 (Giulia Bertoglio); 5 Jul 2025 (Katrina Tap, Macey Turner); Goldfields briefing, 2 Dec 2026 · Stanford Magazine, "Into the Outback" (William Coughlin, 2000) · Australian Geographic, "A complete guide to Gwalia, WA" (Bruce Elder, 2023) · Genesis Minerals, Gwalia Operations · Wikipedia: Sons of Gwalia; Gwalia Gold Mine; Gwalia, Western Australia
 
 **Pictures**
-State Library of South Australia (out of copyright): PRG 737/1, B 62485, PRG 280/1/1/31, B 10961, B 53999, B 53971, B 62482, B 8605, B 62492, B 77409, B 76587, PRG 1664/18/15, B 77408, B 77412, B 19243, B 53298, B 20325, B 34675, B 77411, PRG 1642/13/450 (Dorothy Vernon Smith).
-SA State Government Photographer, via Wikimedia Commons (CC0): aerial views, Housing Trust houses, Essington Lewis Avenue, the blast furnace, the shipyard, shipyard workers, the Morgan–Whyalla pipeline.
-Sam Hood, State Library of NSW (public domain) · Allan C. Green, State Library Victoria (public domain) · Australian War Memorial P01185.005 (public domain) · SA Department of Mines, Mining Review 1908 (public domain).
-Wikimedia Commons: Calistemon, "View from Hummock Hill, Whyalla, July 2026" (CC BY-SA 4.0) · Bahnfrend, HMAS Whyalla and views from Hummock Hill, 2017 (CC BY-SA 4.0) · Kaarenmax19, Blast Furnace, Whyalla, 2007 and steelworks, 2011 (CC BY-SA 4.0) · UCL Engineering, blast furnace and casthouse, 2014 (CC BY-SA 2.0) · Adam Jenkins, Port at Whyalla (CC BY 2.0) · Mel Turner, iron ore train, 2012 (CC BY 4.0) · Alexander Macduff, GWA iron ore train (CC0) · Stephen Edmonds, Whyalla Pellet Plant (CC BY-SA 3.0).
-Maps: Natural Earth (public domain). Music: original.
-
-**Tags:** Whyalla, Whyalla steelworks, blast furnace, BHP, South Australia, company town, steel town, Australian history, HMAS Whyalla, Iron Knob, OneSteel, Arrium, GFG Alliance, M Resources, Works Town
+State Library of Western Australia (out of copyright): b7400567, b7400568, b7400569, b7400570, b7400677 (Lou Henry Hoover, 1903); b1920136, b1965030, b2239949, b2239950 (Roy Millar, c.1900–1901); b4393858 (W. E. Elsey, 1927); b7359664 (A. W. McEwan, c.1950); b1924396, b1986116, b2073992, b2213393, b2358323, b4540252, b4543815, b4543882, b6578174, b7356812, b7359645, b7359658, b7359669, b7359670.
+Wikimedia Commons: Bahnfrend (CC BY-SA 4.0): Gwalia gold mine, State Hotel, Hoover House, ghost town, Gwalia Museum, railway station and St Barbara Leonora Operations photos, 2018 · Geomartin (CC BY-SA 4.0): Gwalia open pit, Sons of Gwalia headframe, historic steam winder · Roy Millar, Sons of Gwalia mine c.1921 (public domain) · Leonora, 1899 (public domain).
+Maps: Natural Earth (public domain).
 
 ## Pinned comment
-Was your family part of the Whyalla works? Which part: the shipyard, the blast furnace, the rolling mill, the coke ovens, or the mines at Iron Knob? Next Sunday: Gwalia, WA.
 
-## Cards (30 characters max)
-- At 6:10 (the yard closes): Ford Geelong, "Another town's last day"
-- At 8:52 (Promise 5): Yallourn, "The town dug up for coal"
+Did your family live or work at Gwalia? Did they leave on the trains in December 1963, or come back with the mine in the 1980s? Tell us where they went. Next on Works Town: Lithgow, New South Wales.
 
-## End screen
-Subscribe · Yallourn (Ep. 4) · Best for viewer.
+## End screen and cards
 
-## Playlists
-Company Towns of Australia: Every Episode · Mining Towns of Australia (until there is a second steel town).
+- End screen: Subscribe · Whyalla (Ep 5) · Best for viewer.
+- Card at 3:10 (the collapse): Whyalla, "A steel town's broken deal" (26).
+- Card at 8:24 (1963): Wittenoom, "Another WA town that emptied" (28).
 
-## Shorts (1080×1920, cut from the finished film)
-**Short 1 — artifact "whyalla-short1" on run 51320734176 (44.7 s), with the episode on Sun 3 Jan.** Cover: `thumbs/out/thumb_C.jpg`.
-- Title: This Warship Is Parked 2 km From the Sea #shorts
-- Description: HMAS Whyalla was the first of more than sixty ships built at Whyalla, South Australia. Launched in 1941, bought back for $5,000 in 1984, and carried two kilometres inland in 1987. Full episode on Works Town.
-- Pinned comment: The ship is the first of more than sixty built in Whyalla. The full story is linked above. Has anyone in your family built ships there?
+## Tags / search words
 
-**Short 2 — artifact "whyalla-short2" on run 51320743641 (50.0 s), Wed 6 Jan, 9:00 AM Lagos.**
-- Title: This Australian Town's Furnace Won't Restart #shorts
-- Description: On 14 September 2026, Whyalla's blast furnace was declared finished after more than sixty years. It exists because of one deal, signed in 1958, and that deal is on the table again. Full episode on Works Town.
-- Pinned comment: The full story of the deal behind the furnace is linked above. Did someone in your family work the furnace?
+Gwalia, Sons of Gwalia, Gwalia ghost town, Leonora, Western Australia, ghost town, Herbert Hoover, Hoover House, Sons of Gwalia v Margaretic, gold mine, Goldfields, company town, Works Town, Australian history, State Hotel Gwalia
+
+## Community post (Tue 12 Jan)
+
+Photo: a restored Gwalia tin cottage (thumb C picture, Bahnfrend, CC BY-SA 4.0). "Volunteers saved these tin cottages from the bulldozers. Have you visited Gwalia? What did you find?"

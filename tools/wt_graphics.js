@@ -72,7 +72,7 @@ function sTag(t, s) {   // chapter card, silent: the winder
   ropeCage(t, 150, w.yr, { spin: (w.yr - s.from) * .15 }); winderDial(t, 700, 560, 330, w.yr, { crack, jit, red: s.ov ? 1 : .45, label: s.ov && t > w.hit ? String(s.to) : null, labelC: RED });
   if (s.ov && t > w.hit) { const q = t - w.hit; x.save(); x.globalAlpha = Math.max(0, .5 - q * 1.2); x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.restore(); }
   x.restore();
-  const t0 = s.t0 + .35; drop(s.kicker, 1100, 330, t, t0, { s: 34, ls: 6, c: C.brass, id: 'tk' });
+  const t0 = s.t0 + .35; drop(s.kicker, 1100, 330, t, t0, { s: 30, ls: 5, c: C.brass, id: 'tk' });
   const tl = wrapLines(s.title, { s: 88, f: 'Adv' }, 720); tl.forEach((ln, i) => drop(ln, 1096, 450 + i * 100, t, t0 + .35 + i * .15, { s: 88, c: C.cream, id: 'tt' + i }));
   drop(s.year, 1100, 450 + tl.length * 100 + 44, t, t0 + .8, { s: 64, ls: 4, c: C.brass, id: 'ty' });
   txt(s.place, 1102, 450 + tl.length * 100 + 104, { s: 24, f: 'Mono', w: 600, ls: 3, c: C.dim, a: seg(l, 1.4, 2.0), id: 'tp' });
@@ -270,7 +270,7 @@ function fitView(b) { const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2, k = 
 const PL = { gw: [121.33, -28.92], le: [121.33, -28.88], kg: [121.47, -30.75], pe: [115.86, -31.95], al: [117.88, -35.02], li: [150.15, -33.48], cg: [121.17, -30.95] };
 const RAIL = [[121.47, -30.75], [121.42, -30.35], [121.3, -29.95], [121.22, -29.55], [121.28, -29.2], [121.33, -28.92]];
 const NEXT = [[121.33, -28.92], [126, -30.2], [132, -31.4], [138, -32.4], [144, -33.2], [150.15, -33.48]];
-const VIEWS = { wa: [113.6, -35.6, 125.2, -27.6], aus: [111, -44.5, 156, -9.5] };
+const VIEWS = { wa: [113.4, -35.4, 125.6, -26.6], aus: [111, -44.5, 156, -9.5] };
 function sMap(t, s) {
   const l = t - s.t0, v = fitView(VIEWS[s.view] || VIEWS.wa), P = proj(v), z = lerp(1, 1.05, eio(LK(t, s)));
   x.save(); x.fillStyle = C.sea; x.fillRect(0, 0, W, H); x.translate(W / 2, H / 2); x.scale(z, z); x.translate(-W / 2, -H / 2);
@@ -282,7 +282,7 @@ function sMap(t, s) {
   if (s.mode === 'train') { x.save(); x.strokeStyle = '#6e685c'; x.lineWidth = 5; x.setLineDash([14, 8]); const Q0 = RAIL.map(P); partial(Q0, pathLen(Q0), 1); x.stroke(); x.restore();
     Dt('kg', 'KALGOORLIE', 1, 0); Dt('gw', 'GWALIA', 1, 1, { dy: 34 }); const Q = RAIL.map(P), L = pathLen(Q), k = go(0), kk = k < .5 ? eio(k * 2) : eio(2 - k * 2);
     x.save(); const e = partial(Q, L, Math.max(.001, kk)); x.restore(); if (k > 0 && k < 1) { x.fillStyle = C.brass; x.fillRect(e[0] - 12, e[1] - 12, 24, 24); }
-    txt(k < .5 ? 'TRAINS SENT UP' : 'AND BACK DOWN, FULL', W - 120, 220, { s: 40, f: 'Adv', ls: 4, c: C.brass, al: 'right', a: k > 0 ? 1 : 0, sh: 'rgba(0,0,0,.9)' }); }
+    txt(k < .5 ? 'TRAINS SENT UP' : 'AND BACK DOWN, FULL', 120, 900, { s: 40, f: 'Adv', ls: 4, c: C.brass, al: 'left', a: k > 0 ? 1 : 0, sh: 'rgba(0,0,0,.9)' }); }
   if (s.mode === 'albany') { Dt('al', 'ALBANY · MAY 1897', seg(l, .2, .6), 0, { al: 'right', dx: -22 }); Dt('cg', 'COOLGARDIE', seg(l, .8, 1.2), 0, { al: 'right', dx: -22 }); Dt('gw', 'GWALIA', seg(l, 1.2, 1.6), 1, { dy: 34 }); }
   if (s.mode === 'next') { const Q = NEXT.map(P), L = pathLen(Q), k = eio(go(0)); x.save(); x.strokeStyle = C.brass; x.lineWidth = 4; x.setLineDash([12, 9]); const e = partial(Q, L, k); x.stroke(); x.restore();
     Dt('gw', 'GWALIA', 1, 0, { al: 'right', dx: -26 }); Dt('li', 'LITHGOW', seg(l, on - s.t0 + (s.dur || 3.2) - .3, on - s.t0 + (s.dur || 3.2)), 1, { dy: 38, al: 'right', dx: -10 });

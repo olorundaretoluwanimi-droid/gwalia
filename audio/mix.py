@@ -66,15 +66,16 @@ def pulse(t, bb, cc, f, vib=.2):   # pizzicato bass on 1 and 3, soft vibraphone 
     E(t, 'contrabass_pizz', lo(bb), BEAT, .5, 0, .1, f); E(t + 2 * BEAT, 'contrabass_pizz', lo(bb), BEAT, .42, 0, .085, f)
     for j in range(8): E(t + j * BEAT / 2, 'vibraphone', oc(cc[j % 3], 1), BEAT * .45, vib * (1.1 if j % 2 == 0 else .8), .25, .03, f)
 def accordion_oompah(t, bb, cc, f):
-    for j in range(4): E(t + j * BEAT, 'accordion', mid(bb) if j % 2 == 0 else cc[1], BEAT * .55, .3 if j % 2 == 0 else .22, -.15, .045 if j % 2 == 0 else .032, f)
+    for j in range(4): E(t + j * BEAT, 'accordion', mid(bb) if j % 2 == 0 else cc[1], BEAT * .6, .34 if j % 2 == 0 else .26, -.15, .11 if j % 2 == 0 else .08, f)
 for k, (name, b0, b1) in enumerate(SP):
     first, last = k == 0, k == len(SP) - 1
-    lo_i, hi = (b0 if first else b0 - XF), (b1 if last else b1 + XF)
+    lo_i, hi = (b0 if first else b0 - XF - (4 if name == 'now' else 0)), (b1 if last else b1 + XF)
     if name == 'hook': hi = bar_at(title['t0'] - .4) + 1
     for i in range(lo_i, hi):
         t = bt(i)
         if t < G0 - .01 or t > DUR - 2: continue
         f = fader(i, b0, b1, first, last)
+        if name == 'now': f = fader(i, b0, b1, True, last)   # straight in after the ident (its own short fade-in covers the join)
         if name == 'hook' and t + BAR > title['t0']: f *= clamp01((title['t0'] - .3 - t) / BAR)   # breathes out into the ident (no hard stop)
         bb, cc = CH[chord(i)]
         if name in ('hook', 'now'):
@@ -84,15 +85,15 @@ for k, (name, b0, b1) in enumerate(SP):
             for j in (0, 3, 6): E(t + j * BEAT / 2, 'vibraphone', oc(cc[(j // 3) % 3], 1), BEAT * 1.2, .2, .25, .03, f)
             E(t, 'cellos', mid(bb), BAR + .3, .2, -.2, .05, f, attack=1.2); E(t, 'contrabass', lo(bb), BAR + .3, .22, 0, .06, f, attack=1.0)
         elif name == 'y81':   # warmer: accordion chords, pizzicato cellos
-            for p in cc: E(t, 'accordion', p, BAR * .96, .22, -.1, .025, f, attack=.4)
-            E(t, 'cellos_pizz', mid(bb), BEAT, .4, -.25, .07, f); E(t + 2 * BEAT, 'cellos_pizz', cc[0], BEAT, .32, -.25, .055, f)
+            for p in cc: E(t, 'accordion', p, BAR * .96, .24, -.1, .045, f, attack=.4)
+            E(t, 'cellos_pizz', mid(bb), BEAT, .42, -.25, .09, f); E(t + 2 * BEAT, 'cellos_pizz', cc[0], BEAT, .34, -.25, .07, f)
             E(t, 'violas', cc[2], BAR + .3, .14, .25, .025, f, attack=1.4)
         elif name == 'y63':   # the low point: slow strings only
             E(t, 'contrabass', lo(bb), BAR + .4, .22, 0, .07, f, attack=1.4); E(t, 'cellos', mid(bb), BAR + .4, .22, -.2, .06, f, attack=1.6)
             E(t, 'violas', cc[1], BAR + .4, .17, .15, .04, f, attack=1.8); E(t, 'violins', oc(cc[2], 1), BAR + .4, .12, .3, .022, f, attack=2.0)
         elif name in ('y98', 'close'):   # brighter: accordion oom-pah; the close turns back into the pulse
             fwd = 0.0 if name == 'y98' else clamp01((i - b0 - 6) / 4)
-            accordion_oompah(t, bb, cc, f * (1 - fwd)); E(t, 'violas', cc[2], BAR + .3, .14, .25, .025, f * (1 - fwd), attack=1.4)
+            accordion_oompah(t, bb, cc, f * (1 - fwd)); E(t, 'violas', cc[2], BAR + .3, .16, .25, .05, f * (1 - fwd), attack=1.4); E(t, 'cellos', mid(bb), BAR + .3, .18, -.2, .045, f * (1 - fwd), attack=1.2)
             if fwd > 0: pulse(t, bb, cc, f * fwd, .2); E(t, 'cellos', mid(bb), BAR + .3, .2, -.2, .045, f * fwd, attack=1.2)
     # each colour's tune on the card downbeat (the card has no voice), once more later in long chapters
     if name == 'hook': pass
@@ -110,9 +111,9 @@ if len(mus) < N: mus = np.pad(mus, ((0, N - len(mus)), (0, 0)))
 mus = S.room(mus, size=.6, mix=.22)
 _e = np.sqrt(uniform_filter1d((mus ** 2).mean(1), int(2.0 * SR)) + 1e-12); _on = _e > np.percentile(_e, 20) * 1.5
 _g = np.where(_on, np.clip(np.median(_e[_on]) / _e, 10 ** (-4 / 20), 10 ** (6 / 20)), 1.0); mus *= uniform_filter1d(_g, int(1.5 * SR))[:, None]
-i0, i1 = int((title['t0'] - .6) * SR), int((title['t0'] + 8.0) * SR); ff = int(.6 * SR)   # under the ident the ident is the only music: a short fade, never a cut
+i0, i1 = int((title['t0'] - .6) * SR), int((title['t0'] + 7.0) * SR); ff = int(.6 * SR)   # under the ident the ident is the only music: a short fade, never a cut
 mus[i0:i0 + ff] *= np.linspace(1, 0, ff)[:, None]; mus[i0 + ff:i1] = 0
-fi = int(.8 * SR); mus[i1:i1 + fi] *= np.linspace(0, 1, fi)[:, None]
+fi = int(1.4 * SR); mus[i1:i1 + fi] *= np.linspace(0, 1, fi)[:, None]
 # ── sound marks (kept low) ──
 fx = np.zeros((N, 2), np.float32)
 def shutter(v=1.0):
