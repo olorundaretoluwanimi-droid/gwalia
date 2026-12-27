@@ -48,8 +48,8 @@ L('now', 'a06', "There's no lift for the ore. Trucks carry it up a spiral road c
   "There's no lift for the ore.", "Trucks carry it up a spiral road called the Hoover Decline,", "nearly twelve kilometres long.", "At the speed limit, a loaded truck takes", "just under two hours to reach the light.")
 L('now', 'a07', "At the bottom, it's close to thirty degrees, and as humid as the tropics.",
   "At the bottom, it's close to thirty degrees,", "and as humid as the tropics.")
-L('now', 'a08', "Since twenty twenty-three, the mine has belonged to Genesis Minerals. It still pulls out more than a hundred thousand ounces of gold a year.",
-  "Since 2023, the mine has belonged to Genesis Minerals.", "It still pulls out more than a hundred thousand ounces", "of gold a year.")
+L('now', 'a08', "Since twenty twenty-three, the mine has belonged to Genesis Minerals. When Genesis bought it, it was producing more than a hundred thousand ounces of gold a year.",
+  "Since 2023, the mine has belonged to Genesis Minerals.", "When Genesis bought it, it was producing", "more than a hundred thousand ounces of gold a year.")
 L('now', 'a09', "Up on the hill, the old mine manager's house looks out over it all. It's a bed and breakfast now. It's named after the young American who planned it. We'll get to him.",
   "Up on the hill, the old mine manager's house", "looks out over it all.", "It's a bed and breakfast now.", "It's named after the young American who planned it.", "We'll get to him.")
 L('now', 'a10', "So the gold never ran out. The mine never closed for good. Which leaves the question from the start. If the hole kept paying, who went broke?",
@@ -104,8 +104,8 @@ L('y81', 'c04', "It's the only large timber incline headframe left standing in A
   "It's the only large timber incline headframe", "left standing in Australia.")
 L('y81', 'c05', "When the pit was finished, in nineteen ninety-nine, the mining went back underground.",
   "When the pit was finished, in 1999,", "the mining went back underground.")
-L('y81', 'c06', "But here's the thing. When the Lalors arrived, there almost wasn't a town left to borrow a name from.",
-  "But here's the thing.", "When the Lalors arrived,", "there almost wasn't a town left to borrow a name from.")
+L('y81', 'c06', "But here's the thing. When the Lalor brothers arrived, there almost wasn't a town left to borrow a name from.",
+  "But here's the thing.", "When the Lalor brothers arrived,", "there almost wasn't a town left to borrow a name from.")
 L('y81', 'c07', "In nineteen seventy, a geologist named Don Reid and his wife Donna came to Gwalia for nickel exploration. They moved into the empty manager's house on the hill.",
   "In 1970, a geologist named Don Reid and his wife Donna", "came to Gwalia for nickel exploration.", "They moved into the empty manager's house on the hill.")
 L('y81', 'c08', "Then officials arrived to knock down the tin cottages and clear the site. Donna Reid went to the local council, and talked them out of it.",
@@ -129,8 +129,8 @@ L('y63', 'd02', "On the sixth of December, the directors met, and heard the ore 
   "On 6 December, the directors met,", "and heard the ore that was left was poor.", "There was no option but to close.")
 L('y63', 'd03', "On the thirteenth, the town was told. The mine would shut on New Year's Eve.",
   "On the 13th, the town was told.", "The mine would shut on New Year's Eve.")
-L('y63', 'd04', "It didn't last that long. On the twenty-seventh, an ore cart coming up the shaft was overwound. It smashed into the headframe, and put the southern shaft out of action.",
-  "It didn't last that long.", "On the 27th, an ore cart coming up the shaft was overwound.", "It smashed into the headframe,", "and put the southern shaft out of action.")
+L('y63', 'd04', "It didn't last that long. On the twenty-seventh, a cart loaded with ore was hauled too far up the shaft. It crashed into the headframe, and the southern shaft was out of action.",
+  "It didn't last that long.", "On the 27th, a cart loaded with ore", "was hauled too far up the shaft.", "It crashed into the headframe,", "and the southern shaft was out of action.")
 L('y63', 'd05', "The next day, the twenty-eighth of December, the whistle blew for the end of the final shift.",
   "The next day, 28 December,", "the whistle blew for the end of the final shift.")
 L('y63', 'd06', "The apprentice who blew it was Terry Demasson. He kept that whistle.",
@@ -175,8 +175,8 @@ L('y98', 'e09', "The town he left behind kept growing. Tin cottages for the mine
   "The town he left behind kept growing.", "Tin cottages for the miners' families.", "A tramway to Leonora.", "Shops, sports clubs, a school.")
 L('y98', 'e10', "In nineteen-oh-three, the government built the pub itself. Gwalia's State Hotel was the first government-owned hotel in Western Australia.",
   "In 1903, the government built the pub itself.", "Gwalia's State Hotel was the first", "government-owned hotel in Western Australia.")
-L('y98', 'e11', "In nineteen nineteen, fifty miners refused to drink there until their conditions were met. It's remembered as the state's first beer strike.",
-  "In 1919, fifty miners refused to drink there", "until their conditions were met.", "It's remembered as the state's first beer strike.")
+L('y98', 'e11', "Fifty miners refused to drink there in nineteen nineteen, until their conditions were met. It's remembered as the state's first beer strike.",
+  "Fifty miners refused to drink there in 1919,", "until their conditions were met.", "It's remembered as the state's first beer strike.")
 L('y98', 'e12', "By then, Sons of Gwalia was the deepest mine in Western Australia. In nineteen twenty-one, a fire destroyed half of it. It was two years before the mine reopened.",
   "By then, Sons of Gwalia was the deepest mine in Western Australia.", "In 1921, a fire destroyed half of it.", "It was two years before the mine reopened.")
 L('y98', 'e13', "When it did, new families came, from Italy, from Greece, and from Yugoslavia. Most of the miners, right up to the end, were Italian or Yugoslav.",
@@ -191,8 +191,8 @@ L('y98', 'e16', "Enormous potential, the young engineer said. He had no way of k
 # ── close: the cage runs back down ──
 L('close', 'z01', "So let the cage back down. Past the boom, and the fire, and the beer strike. Past the whistle, and the trains. Past the Reids, and the bulldozers. Past the company, and the court.",
   "So let the cage back down.", "Past the boom, and the fire, and the beer strike.", "Past the whistle, and the trains.", "Past the Reids, and the bulldozers.", "Past the company, and the court.")
-L('close', 'z02', "To now. Two kilometres down, under a town where only a handful of people still live. And this year, the miners drilled back up into the old levels, where digging stopped in the nineteen-sixties. They found new gold there.",
-  "To now. Two kilometres down,", "under a town where only a handful of people still live.", "And this year, the miners drilled back up into the old levels,", "where digging stopped in the 1960s.", "They found new gold there.")
+L('close', 'z02', "To now. Two kilometres down, under a ghost town. And late in twenty twenty-six, the miners drilled back up into the old levels, where digging stopped in the nineteen-sixties. They found new gold there.",
+  "To now. Two kilometres down,", "under a ghost town.", "And late in 2026, the miners drilled back up into the old levels,", "where digging stopped in the 1960s.", "They found new gold there.")
 L('close', 'z03', "In twenty twenty-five, a storm tore the roof off one of the old miner's cottages. The shire had it marked for demolition. Vanessa Williams and her father offered two thousand dollars, for a ninety-nine-year lease, to save it.",
   "In 2025, a storm tore the roof off", "one of the old miner's cottages.", "The shire had it marked for demolition.", "Vanessa Williams and her father offered $2,000,", "for a 99-year lease, to save it.")
 Q('close', 'z04', "As she put it: once it's gone, it's gone.",
@@ -206,8 +206,8 @@ L('close', 'z07', "Our next company town is on the other side of the continent, 
   "Our next company town is on the other side of the continent,", "in the Blue Mountains: Lithgow, New South Wales.")
 
 # spoken-text respellings for the voice (captions keep the real spelling). Order matters: longer names first.
-SAY = {'Margaretic': 'Marga-rettik', 'Gwalia': 'Gwah-lia', 'Leonora': 'Lee-o-nora', 'Lalor': 'Lawler', 'Moreing': 'Moring', 'Bewick': 'Bew-ick',
-       'Demasson': 'Deh-masson', 'Mazza': 'Matza', 'Callinan': 'Callinan', 'Tobias': 'Toe-buy-us', 'Lithgow': 'Lith-go'}
+SAY = {'Margaretic': 'Marga-rettik', 'Gwalia': 'Gwaw-lia', 'Leonora': 'Lee-o-nora', 'Lalor': 'Lawler', 'Moreing': 'Moring', 'Bewick': 'Bew-ick',
+       'Mazza': 'Matza', 'Callinan': 'Callinan', 'Tobias': 'Toe-buy-us', 'Lithgow': 'Lith-go'}
 SAY_LINE = {}
 def say(s, i=None):
     for a, b in SAY.items(): s = s.replace(a, b)

@@ -29,7 +29,7 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 ## Traditional Owners and the name
 
 - The plan lists Kuwarra, Tjupan and Wangkatha for the Leonora area and asks for a check with the Shire / Gwalia Museum. That email has not been sent (the user decides). The film uses the plan's fallback: "We acknowledge the Traditional Owners of the Leonora district, whose Country this is." (ch. 1) and the same in the credits.
-- Pronunciation: the narrator says GWAH-lee-uh (respelt "Gwah-lia"). Viewers report "Goylia" / "Gawlia". Not yet checked with the museum (see PERMISSIONS.md).
+- Pronunciation (re-recorded 27 Dec 2026): the narrator says **GWAW-lee-uh** (respelt "Gwaw-lia"; whisper hears it as "Guaulia"). Locally it's "Gworlia": Outback Family History blog, *Ghost Towns – Gwalia and Big Bell* ("pronounced locally as Gworlia – but in Wales as Gwalia, with a short a"), and a Gwalia Ghost Town & Museum photo on Tripadvisor captioned "GWALIA pronounce GWORLIA". In an Australian (non-rhotic) accent that is GWAW-lee-uh, matching viewers' "Gawlia". The first cut said GWAH-lee-uh (the Welsh way). Still worth confirming with the museum (see PERMISSIONS.md).
 
 ## Line by line
 
@@ -46,8 +46,8 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 | b15 | Gold assets sold to St Barbara, 21 March 2005, A$38 million; E&Y $125 million settlement, 4 Sep 2009 | Wikipedia, *Sons of Gwalia*; *Gwalia Gold Mine* |
 | a01 | 4 km south of Leonora | Wikipedia, *Gwalia, Western Australia* |
 | a04, a06, a07 | 1,660 m (2019); deepest trucking mine in the world; Hoover Decline nearly 12 km; just under 2 hours to the surface at 30 km/h; close to 30 °C, humid | ABC News, 22 Apr 2019, "Inside Australia's deepest gold mine" (Jarrod Lucas) |
-| a05, z02 | About 2 km below the surface; drilling in upper levels "where mining ceased in the 1960s" found wide, high-grade mineralisation | ABC Goldfields briefing, 2 Dec 2026 |
-| a08 | Genesis Minerals owner since 2023; ~120–130 koz a year at acquisition; 138,050 oz in 2022–23 | genesisminerals.com.au (Gwalia Operations); Wikipedia, *Gwalia Gold Mine* |
+| a05, z02 | About 2 km below the surface; drilling in upper levels "where mining ceased in the 1960s" found wide, high-grade mineralisation (narration: "late in 2026", since the film airs in January 2027; "under a ghost town" replaces an unsourced "only a handful of people") | ABC Goldfields briefing, 2 Dec 2026 |
+| a08 | Genesis Minerals owner since 2023. Narration: "When Genesis bought it, it was producing more than a hundred thousand ounces of gold a year" (~120–130 koz a year at acquisition; 138,050 oz in 2022–23) | genesisminerals.com.au (Gwalia Operations); Wikipedia, *Gwalia Gold Mine* |
 | a09 | Mine manager's house, now a bed and breakfast | Shire of Leonora (museum history); Wikipedia |
 | c01–c02 | Sons of Gwalia NL incorporated Aug 1981 (28 Aug); 1983 prospectus raised $2.5 million on the Perth Stock Exchange; open pit from 1983, cut into the old workings | Wikipedia, *Sons of Gwalia*; Australian Geographic (Bruce Elder, 17 Mar 2023); Wikipedia, *Gwalia* |
 | c03–c04 | Headframe moved to its present spot in 1987; "the only surviving large timber incline headframe in Australia" | Australian Geographic, 2023 |
@@ -57,7 +57,7 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 | c11 | 1995: rights to restore the cottages auctioned, bids $20–$1,000 | Shire of Leonora, *A Brief History of Gwalia Museum* |
 | c12 | State Hotel restored by Western Mining Corporation; used as a mining company's regional office | inHerit, State Hotel (fmr) |
 | d01, d13 | About 1,200 → 40 in just under three weeks | Shire of Leonora, *Brief History of Gwalia* |
-| d02–d04 | 6 Dec directors meet, poor ore; 13 Dec closure announced for New Year's Eve; 27 Dec ore cart overwound, headframe damaged, southern shaft out of action | Shire of Leonora, *1930–1963* |
+| d02–d04 | 6 Dec directors meet, poor ore; 13 Dec closure announced for New Year's Eve; 27 Dec an ore cart "overwound, damaging the headframe, and putting the southern shaft out of action" (narration: "a cart loaded with ore was hauled too far up the shaft") | Shire of Leonora, *1930–1963* |
 | d05 | Final whistle 28 Dec 1963 | Gwalia Museum, *Boom to Bust* |
 | d06 | Terry Demasson blew the last whistle and kept it | ABC 22 Apr 2019 |
 | d07 | Trains from Kalgoorlie; took what they could carry | Shire of Leonora |
@@ -72,8 +72,9 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 | e06 | 17 Nov 1897 option exercised; Hoover in charge from 1 May 1898 | Stanford Magazine; Shire of Leonora |
 | e07 | Cost cutting, contract labour, Italian miners | Shire of Leonora (quotes Hoover: "I have a bunch of Italians coming up…") |
 | e08 | Sent to China end of 1898; elected President 1928 | Shire; Wikipedia |
+| e09 | Tramway to Leonora; shops; sports clubs; a school | State Library of WA records: Leonora–Gwalia steam tramway 1903–1907 (b1986881), electric tram c.1908 (b6578174); the Co-operative Store, Gwalia c.1917 (b4577856); Mazza's store est. 1910 (ABC 2023); First ladies croquet club, Gwalia c.1900 (b2003085), Gwalia Soccer Club 1950 (b2073992); Gwalia State School portraits (b7359654–b7359658) |
 | e10 | State Hotel 1903, first government-owned hotel in WA (built for £6,000) | Shire of Leonora; Australian Geographic |
-| e11 | 1919 beer strike, 50 resident miners | Australian Geographic, 2023 |
+| e11 | 1919: "the site of the state's first beer strike, when 50 resident miners vowed not to return to the hotel until their conditions were met" | Australian Geographic (Bruce Elder, 17 Mar 2023) — "first" is AG's word |
 | e12 | Deepest mine in WA by 1919; fire Jan 1921 destroyed half the mine; reopened 1923 | Gwalia Museum; Shire of Leonora |
 | e13 | Italian, Greek, Yugoslav migrants after 1923; most miners Italian or Yugoslav to the closure | Gwalia Museum; Shire of Leonora |
 | e14 | Old-time miners reached about a kilometre down with hand tools | ABC 22 Apr 2019 |

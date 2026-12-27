@@ -27,7 +27,7 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 **a05** By the end of 2026, the ABC was putting it at two kilometres down.
 **a06** There's no lift for the ore. Trucks carry it up a spiral road called the Hoover Decline, nearly twelve kilometres long. At the speed limit, a loaded truck takes just under two hours to reach the light.
 **a07** At the bottom, it's close to thirty degrees, and as humid as the tropics.
-**a08** Since 2023, the mine has belonged to Genesis Minerals. It still pulls out more than a hundred thousand ounces of gold a year.
+**a08** Since 2023, the mine has belonged to Genesis Minerals. When Genesis bought it, it was producing more than a hundred thousand ounces of gold a year.
 **a09** Up on the hill, the old mine manager's house looks out over it all. It's a bed and breakfast now. It's named after the young American who planned it. We'll get to him.
 **a10** So the gold never ran out. The mine never closed for good. Which leaves the question from the start. If the hole kept paying, who went broke?
 
@@ -60,7 +60,7 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 **c03** The pit grew so big that the old timber headframe and its winder were in the way. In 1987, they were moved to where they stand now.
 **c04** It's the only large timber incline headframe left standing in Australia.
 **c05** When the pit was finished, in 1999, the mining went back underground.
-**c06** But here's the thing. When the Lalors arrived, there almost wasn't a town left to borrow a name from.
+**c06** But here's the thing. When the Lalor brothers arrived, there almost wasn't a town left to borrow a name from.
 **c07** In 1970, a geologist named Don Reid and his wife Donna came to Gwalia for nickel exploration. They moved into the empty manager's house on the hill.
 **c08** Then officials arrived to knock down the tin cottages and clear the site. Donna Reid went to the local council, and talked them out of it.
 **c09** *[quote card]* She told the ABC: “We got here just at the right time to stop the bulldozers.”
@@ -75,7 +75,7 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 **d01** In 1963, Gwalia was a working town of around twelve hundred people, built around one mine.
 **d02** On 6 December, the directors met, and heard the ore that was left was poor. There was no option but to close.
 **d03** On the 13th, the town was told. The mine would shut on New Year's Eve.
-**d04** It didn't last that long. On the 27th, an ore cart coming up the shaft was overwound. It smashed into the headframe, and put the southern shaft out of action.
+**d04** It didn't last that long. On the 27th, a cart loaded with ore was hauled too far up the shaft. It crashed into the headframe, and the southern shaft was out of action.
 **d05** The next day, 28 December, the whistle blew for the end of the final shift.
 **d06** The apprentice who blew it was Terry Demasson. He kept that whistle.
 **d07** Trains were sent up from Kalgoorlie. People took what they could carry, and left the rest.
@@ -100,7 +100,7 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 **e08** Before it was even finished, at the end of 1898, he was sent to China. Thirty years later, he was elected President of the United States.
 **e09** The town he left behind kept growing. Tin cottages for the miners' families. A tramway to Leonora. Shops, sports clubs, a school.
 **e10** In 1903, the government built the pub itself. Gwalia's State Hotel was the first government-owned hotel in Western Australia.
-**e11** In 1919, fifty miners refused to drink there until their conditions were met. It's remembered as the state's first beer strike.
+**e11** Fifty miners refused to drink there in 1919, until their conditions were met. It's remembered as the state's first beer strike.
 **e12** By then, Sons of Gwalia was the deepest mine in Western Australia. In 1921, a fire destroyed half of it. It was two years before the mine reopened.
 **e13** When it did, new families came, from Italy, from Greece, and from Yugoslavia. Most of the miners, right up to the end, were Italian or Yugoslav.
 **e14** Men worked with hand tools and rock drills, a long way down. By the time it closed, the old mine went about a kilometre below the surface.
@@ -111,7 +111,7 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 
 
 **z01** So let the cage back down. Past the boom, and the fire, and the beer strike. Past the whistle, and the trains. Past the Reids, and the bulldozers. Past the company, and the court.
-**z02** To now. Two kilometres down, under a town where only a handful of people still live. And this year, the miners drilled back up into the old levels, where digging stopped in the 1960s. They found new gold there.
+**z02** To now. Two kilometres down, under a ghost town. And late in 2026, the miners drilled back up into the old levels, where digging stopped in the 1960s. They found new gold there.
 **z03** In 2025, a storm tore the roof off one of the old miner's cottages. The shire had it marked for demolition. Vanessa Williams and her father offered $2,000, for a 99-year lease, to save it.
 **z04** *[quote card]* As she put it: “Once it's gone, it's gone.”
 **z05** The company that borrowed Gwalia's name is gone. The town that gave it is still here, because people kept saying no to the bulldozers.

@@ -58,7 +58,7 @@ S = {
  'h03': dict(type='aug', go=.25, per=.16, items=[CT(800000000, 'OWED', at=-.62, x=960, y=880, s=110, pre='$', post='+')]),
  'h04': dict(type='cert', fAt=0, fDur=.01, items=[ST('WORTHLESS', at=-.72, x=960, y=520, s=130, rot=-12, c=RED, seed=3)]),
  'h05': TY(['SONS OF GWALIA', 'v MARGARETIC'], img='c_mine3', tag='HIGH COURT OF AUSTRALIA · [2007] HCA 1', hl=1, at=.2, step=.6),
- 'h06': H('c_museum5', 'The Sons of Gwalia headframe, Gwalia Museum · photo 2018', z=[1.0, 1.1], fy=.3),
+ 'h06': [(0, H('c_museum5', 'The Sons of Gwalia headframe, Gwalia Museum · photo 2018', z=[1.0, 1.1], fy=.3)), (.5, P('s_b1920136_1', 'Sons of Gwalia Gold Mine · 1901'))],
  'h07': [(0, H('c_ghost3', 'Tin cottages, Gwalia · photo 2018', z=[1.0, 1.1])), (.5, H('c_ghost5', GW, z=[1.04, 1.12], items=[ST('EMPTY SINCE 1963', at=-.6, x=1480, y=190, s=56)]))],
  'h08': [(0, H('c_mine1', 'The Gwalia pit beside the old town · photo 2018', z=[1.0, 1.1])), (.5, H('c_openpit', 'The Gwalia open pit', z=[1.0, 1.1], items=[ST('$800 MILLION?', at=-.55, x=1500, y=190, s=64)]))],
  'h09': WN(2026, 2004, wAt=1.0, wDur=3.0),
