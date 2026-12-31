@@ -72,10 +72,10 @@ function sTag(t, s) {   // chapter card, silent: the winder
   ropeCage(t, 150, w.yr, { spin: (w.yr - s.from) * .15 }); winderDial(t, 700, 560, 330, w.yr, { crack, jit, red: s.ov ? 1 : .45, label: s.ov && t > w.hit ? String(s.to) : null, labelC: RED });
   if (s.ov && t > w.hit) { const q = t - w.hit; x.save(); x.globalAlpha = Math.max(0, .5 - q * 1.2); x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.restore(); }
   x.restore();
-  const t0 = s.t0 + .35; drop(s.kicker, 1100, 330, t, t0, { s: 30, ls: 5, c: C.brass, id: 'tk' });
-  const tl = wrapLines(s.title, { s: 88, f: 'Adv' }, 720); tl.forEach((ln, i) => drop(ln, 1096, 450 + i * 100, t, t0 + .35 + i * .15, { s: 88, c: C.cream, id: 'tt' + i }));
-  drop(s.year, 1100, 450 + tl.length * 100 + 44, t, t0 + .8, { s: 64, ls: 4, c: C.brass, id: 'ty' });
-  txt(s.place, 1102, 450 + tl.length * 100 + 104, { s: 24, f: 'Mono', w: 600, ls: 3, c: C.dim, a: seg(l, 1.4, 2.0), id: 'tp' });
+  const sp = s.sp ?? 1, t0 = s.t0 + .35 * sp; drop(s.kicker, 1100, 330, t, t0, { s: 30, ls: 5, c: C.brass, id: 'tk' });
+  const tl = wrapLines(s.title, { s: 88, f: 'Adv' }, 720); tl.forEach((ln, i) => drop(ln, 1096, 450 + i * 100, t, t0 + (.35 + i * .15) * sp, { s: 88, c: C.cream, id: 'tt' + i }));
+  drop(s.year, 1100, 450 + tl.length * 100 + 44, t, t0 + .8 * sp, { s: 64, ls: 4, c: C.brass, id: 'ty' });
+  txt(s.place, 1102, 450 + tl.length * 100 + 104, { s: 24, f: 'Mono', w: 600, ls: 3, c: C.dim, a: seg(l, 1.4 * sp, 2.0 * sp), id: 'tp' });
   if (s.ov && t > w.hit) stamp('OVERWOUND', 1340, 900, t, w.hit + .25, { s: 64, c: RED, rot: -5, seed: 4, id: 'ow' });
   srcTag('DRAWING: ILLUSTRATIVE', 60, 1050, .6);
 }

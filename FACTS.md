@@ -81,3 +81,43 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 | e15 | More than 2 million ounces in six decades | Stanford Magazine (Wikipedia gives 2.5–2.64 million oz, 1897–1963) |
 | z03–z04 | 2025 storm; cottage earmarked for demolition; $2,000 for a 99-year lease; "Once it's gone, it's gone." | ABC 5 Jul 2025 (Katrina Tap, Macey Turner) |
 | z07 | Next episode: Lithgow, NSW (user's choice) | — |
+
+## Handoff check, 31 Dec 2026: lines that had no row
+
+| Line | Claim | Source |
+|---|---|---|
+| h05, b10–b12, b14 | Margaretic took the case to the High Court and won; shareholders' misrepresentation claims rank with creditors; the case name | HCA, *Sons of Gwalia Ltd v Margaretic* [2007] HCA 1 |
+| h06–h07 | The company took the mine's name; the town took it too; town empty since the 1963 closure (41 years by 2004) | Deviations table (Shire of Leonora); row d01 |
+| h08 | The mine kept going deeper; debts over $800 million | Rows a04–a07, h03 |
+| h09–h10 | Story device and channel line (no claim) | — |
+| a02 | Ghost town you can walk through: tin cottages, timber headframe, the State Hotel. **Reworded 31 Dec 2026**: "two-storey" dropped (no source checked) | Gwalia Museum; inHerit, *State Hotel (fmr)*; Wikipedia, *Gwalia, Western Australia* |
+| a03 | An open pit cut into the old workings. **Reworded 31 Dec 2026**: the old "the old town sits at its edge like a model" had no source | Wikipedia, *Gwalia, Western Australia* ("A superpit cut into the original workings"); *Gwalia Gold Mine* |
+| a10 | The mine never closed for good (1963 closure, 1983 reopening, still mining) | Rows c01–c02, a05 |
+| b04–b06 | What hedging is (selling future gold at today's price), and its two risks | HCA [2007] HCA 1 (the alleged reserves shortfall against gold delivery contracts); general definition, no figures |
+| b07 | Sons of Gwalia was hit by both falling reserves and hedging losses | Row h03 |
+| b16 | Subscribe line (no claim) | — |
+| b17, c06, c13 | The Lalor brothers named the 1981 company after the town; it had nearly been bulldozed | Rows b03, c01, c07–c10 |
+| d03 | 13 Dec 1963 closure announcement | Row d02–d04 |
+| d14 | About 1,200 people lived there | Row d01 |
+| e16 | His "enormous potential" words; the mine still digging | Rows e05, a05 |
+| z01, z05 | Summary of the film | Rows above |
+| z06 | The December 1963 trains | Row d07 |
+
+## Pronunciation (table)
+
+The voice gets the respelling, and the captions keep the real spelling. ⚠ = not checked against audio.
+
+| Name | Respelling sent to the voice | Source |
+|---|---|---|
+| Gwalia | Gwaw-lia (GWAW-lee-uh) | ⚠ Outback Family History blog ("pronounced locally as Gworlia"); museum photo caption on Tripadvisor ("GWORLIA"). No audio. The Gwalia Museum email is still the user's call |
+| Leonora | Lee-o-nora | ⚠ no audio checked |
+| Margaretic | Marga-rettik | ⚠ no source. The name is Croatian (Margaretić, said "-tich"); the narrator says it the way Australian news usually reads it. Worth checking |
+| Lalor | Lawler | Wikipedia, *Peter Lalor* (IPA /ˈlɔːlər/), the Australian way of saying the name |
+| Moreing (Bewick, Moreing) | Moring | ⚠ no audio checked |
+| Bewick | Bew-ick | ⚠ no audio checked |
+| Mazza | Matza | ⚠ Italian name; no audio checked |
+| Callinan | Callinan | as written |
+| Tobias | Toe-buy-us | English usage |
+| Demasson | (as written) | ⚠ no audio checked |
+| Lithgow | Lith-go | Wikipedia IPA |
+| Kalgoorlie, Hoover, Reid, Genesis | (as written) | common usage |

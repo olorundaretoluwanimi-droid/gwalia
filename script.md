@@ -21,8 +21,8 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 
 *[chapter card, silent: the winder]*
 **a01** Gwalia is four kilometres south of Leonora, in the northern goldfields of Western Australia. We acknowledge the Traditional Owners of the Leonora district, whose Country this is.
-**a02** Today it's a ghost town you can walk through. Tin cottages on red dirt. A tall timber headframe. A grand two-storey pub.
-**a03** And right beside it, a hole. The open pit is so wide that the old town sits at its edge like a model.
+**a02** Today it's a ghost town you can walk through. Tin cottages on red dirt. A tall timber headframe. A grand old pub.
+**a03** And then there's the hole: an open pit, cut into the old mine's workings.
 **a04** Under the pit, the Gwalia mine is still working. In 2019, it reached 1,660 metres below the surface, the deepest trucking mine in the world.
 **a05** By the end of 2026, the ABC was putting it at two kilometres down.
 **a06** There's no lift for the ore. Trucks carry it up a spiral road called the Hoover Decline, nearly twelve kilometres long. At the speed limit, a loaded truck takes just under two hours to reach the light.

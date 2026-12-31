@@ -13,7 +13,9 @@ L = json.load(open(os.path.join(D, 'audio/lines.json'), encoding='utf-8'))
 DUR = json.load(open(os.path.join(D, 'audio/vo/dur.json')))
 WORDS = json.load(open(os.path.join(D, 'audio/vo/words.json'))) if os.path.exists(os.path.join(D, 'audio/vo/words.json')) else {}
 GAP, QGAP, TITLE, END, TAG_IN = 0.55, 1.3, 8.0, 18.0, 1.2
-PRE_CARD, CARD_HOLD, VQ_LEAD, VQ_TAIL = 0.6, 5.2, 1.1, 1.6
+VQ_LEAD, VQ_TAIL = 1.1, 1.6
+# chapter cards are NARRATED OVER (handoff 31 Dec 2026): (card length, voice starts, wind starts, wind length, text speed)
+CARD_FIRST, CARD_LATER, CARD_OV = (2.0, .8, .1, 1.4, .55), (3.0, 1.6, .2, 2.0, .8), (3.5, 2.2, .2, 2.2, .8)
 QUIET = {'h04', 'h07', 'a10', 'b07', 'b16', 'b17', 'c13', 'd06', 'd09', 'd13', 'd14', 'e16', 'z04', 'z05', 'z06'}
 PAUSE = {'h04': .3, 'a10': .3, 'd06': .4, 'd09': .6, 'd13': .9, 'e16': .6, 'z04': .4}
 
@@ -62,6 +64,7 @@ S = {
  'h07': [(0, H('c_ghost3', 'Tin cottages, Gwalia · photo 2018', z=[1.0, 1.1])), (.5, H('c_ghost5', GW, z=[1.04, 1.12], items=[ST('EMPTY SINCE 1963', at=-.6, x=1480, y=190, s=56)]))],
  'h08': [(0, H('c_mine1', 'The Gwalia pit beside the old town · photo 2018', z=[1.0, 1.1])), (.5, H('c_openpit', 'The Gwalia open pit', z=[1.0, 1.1], items=[ST('$800 MILLION?', at=-.55, x=1500, y=190, s=64)]))],
  'h09': WN(2026, 2004, wAt=1.0, wDur=3.0),
+ 'h10': cont(),   # "This is Works Town." said over the winder; no title clip (handoff, 31 Dec 2026)
  # ── now ──
  'a01': dict(type='map', view='wa', mode='place'),
  'a02': [(0, H('c_ghost4', GW, z=[1.0, 1.08])), (.32, H('c_hf1', 'The timber headframe · photo', z=[1.0, 1.08], fy=.25)), (.64, H('c_hotel1', 'The State Hotel, Gwalia · photo 2018', z=[1.0, 1.06], items=[PUB('NOW', 'STANDING, RESTORED', .2)]))],
@@ -149,7 +152,7 @@ S = {
 # ── timeline ──
 scenes, subs, voice, cues = [], [], [], []
 def add(sc, t0): sc = dict(sc); sc['t0'] = round(t0, 3); scenes.append(sc); return sc
-def rel(v, vt, t0, d): return round(vt - t0 + (v if v >= 0 else -v * d), 3)
+def rel(v, vt, t0, d): return round(max(.05, vt - t0 + (v if v >= 0 else -v * d)), 3)
 def norm(w): return re.sub(r"[^a-z0-9]", '', w.lower())
 def caption_times(lid, caps, vt, d):
     """start of each caption line = the start of the word it begins with (whisper timings); fallback: share of characters"""
@@ -168,17 +171,19 @@ def caption_times(lid, caps, vt, d):
 t = 0.4; prev_ch = None; title_t = None
 for l in L:
     lid, ch = l['id'], l['chapter']; d = DUR[lid]
-    if ch != prev_ch and ch in CH:   # a silent chapter card with its own hold
-        t += PRE_CARD; kicker, title, yr, place, wa, wb, ov = CH[ch]
-        add(dict(type='tag', kicker=kicker, title=title, year=yr, place=place, chap=ch, ov=ov, **{'from': wa, 'to': wb}), t); cues.append(dict(k='card', t=round(t, 3)))
-        if ov: cues.append(dict(k='verdict', t=round(t + .5 + 2.4 * .55, 3)))
-        t += CARD_HOLD
+    card_end = None
+    if ch != prev_ch and ch in CH:   # the winder card; the chapter's first line starts during it
+        kicker, title, yr, place, wa, wb, ov = CH[ch]; first = not any(x['type'] == 'tag' for x in scenes)
+        cl, lead, wat, wdur, sp = CARD_FIRST if first else (CARD_OV if ov else CARD_LATER)
+        add(dict(type='tag', kicker=kicker, title=title, year=yr, place=place, chap=ch, ov=ov, wAt=wat, wDur=wdur, sp=sp, nofade=1 if first else 0, **{'from': wa, 'to': wb}), t)
+        cues.append(dict(k='card', t=round(t, 3), pk=round(wat + wdur, 3)))
+        if ov: cues.append(dict(k='verdict', t=round(t + wat + wdur * .55, 3)))
+        card_end = t + cl; t += lead
     prev_ch = ch
     if l.get('card'):   # a quote card, read aloud
         c = l['card']; add(dict(type='vcard', q=c['q'], who=c['who'], role=c['role'], src=c['src'], img=VCARD_IMG.get(lid), va=VQ_LEAD, vd=d, line=lid), t)
         cues.append(dict(k='paper', t=round(t, 3))); voice.append(dict(id=lid, t=round(t + VQ_LEAD, 3), d=d, q=1)); t += VQ_LEAD + d + VQ_TAIL; continue
     vt = t
-    if lid == 'h10': continue   # no title card (user, 30 Dec 2026): the cold open runs straight into chapter 1, the score flowing on
     sh = S.get(lid)
     if sh is None: raise SystemExit(f'no shot for {lid}')
     shots = sh if isinstance(sh, list) else [(0, sh)]
@@ -187,7 +192,9 @@ for l in L:
             last = scenes[-1]
             for it in one.get('items', []): it = dict(it); it['at'] = rel(it.get('at', .4), vt, last['t0'], d); last.setdefault('items', []).append(it)
             continue
-        sc = copy.deepcopy(one); sc['line'] = lid; st0 = max(0.0, vt - .25) if fi == 0 else vt + fr * d; sc['vd'] = d - (st0 - vt) if fi else d
+        sc = copy.deepcopy(one); sc['line'] = lid; st0 = max(0.0, vt - .25) if fi == 0 else vt + fr * d
+        if card_end: st0 = max(st0, card_end + (1.2 if fi else 0))
+        sc['vd'] = d - (st0 - vt) if fi else d
         if ch in CHIP: sc['chip'] = CHIP[ch]
         if scenes and scenes[-1]['type'] == 'tag': sc['chipIn'] = 1
         for key in ('nowAt',):
@@ -229,7 +236,7 @@ json.dump(dict(dur=DURT, voice=voice, cues=sorted(cues, key=lambda c: c['t']), t
                scenes=[dict(type=s['type'], t0=s['t0'], t1=s['t1'], line=s.get('line'), chapter=s.get('chap')) for s in scenes]),
           open(os.path.join(D, 'audio/cues.json'), 'w'), indent=0)
 long = [(s.get('line'), s['type'], round(s['t1'] - s['t0'], 1)) for s in scenes if s['type'] in ('hero', 'print') and s['t1'] - s['t0'] > 7.5]
-print(f'{len(scenes)} scenes, {DURT:.1f} s = {DURT / 60:.2f} min, no title card')
+print(f'{len(scenes)} scenes, {DURT:.1f} s = {DURT / 60:.2f} min, no title clip')
 print('stills over 7.5 s:', long)
 for s in scenes:
     if s['type'] == 'tag': print(f"{int(s['t0'] // 60)}:{int(s['t0'] % 60):02d} {s['kicker']} · {s['title']} · {s['year']}")

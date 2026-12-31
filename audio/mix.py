@@ -129,7 +129,7 @@ def verdict(v=1.0):   # the 1963 overwind: one low knock with a short dull metal
 _sw = S.render([dict(t=.05, inst='violins', pitch='B4', dur=1.4, vel=.4, pan=0, gain=.3, attack=.05), dict(t=.05, inst='violas', pitch='E4', dur=1.4, vel=.4, pan=0, gain=.3, attack=.05)], dur=2.0, master=False)
 SWELL = (_sw[::-1] / (np.abs(_sw).max() + 1e-9)).astype(np.float32)   # the rewind: the same reversed string swell on every card
 for c in CU['cues']:
-    if c['k'] == 'card': add(fx, card_thump(.22), c['t'] + .05, .08, 0); add(fx, SWELL[:, 0], c['t'] + 2.4 - len(SWELL) / SR, .055, -.15); add(fx, SWELL[:, 1], c['t'] + 2.4 - len(SWELL) / SR, .055, .15)
+    if c['k'] == 'card': add(fx, card_thump(.22), c['t'] + .05, .08, 0); add(fx, SWELL[:, 0], c['t'] + c.get('pk', 2.4) - len(SWELL) / SR, .055, -.15); add(fx, SWELL[:, 1], c['t'] + c.get('pk', 2.4) - len(SWELL) / SR, .055, .15)
     elif c['k'] == 'verdict': add(fx, verdict(.5), c['t'], .12, 0)
     elif c['k'] == 'shutter': add(fx, shutter(.3), c['t'], .1, -.2)
     elif c['k'] == 'paper': add(fx, paper(.45), c['t'] + .15, .16, .2)

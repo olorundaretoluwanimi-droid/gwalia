@@ -36,10 +36,10 @@ L('hook', 'h10', "This is Works Town.", "This is Works Town.")
 # ── 1 · Now · The deepest hole ──
 L('now', 'a01', "Gwalia is four kilometres south of Leonora, in the northern goldfields of Western Australia. We acknowledge the Traditional Owners of the Leonora district, whose Country this is.",
   "Gwalia is four kilometres south of Leonora,", "in the northern goldfields of Western Australia.", "We acknowledge the Traditional Owners of the Leonora district,", "whose Country this is.")
-L('now', 'a02', "Today it's a ghost town you can walk through. Tin cottages on red dirt. A tall timber headframe. A grand two-storey pub.",
-  "Today it's a ghost town you can walk through.", "Tin cottages on red dirt.", "A tall timber headframe.", "A grand two-storey pub.")
-L('now', 'a03', "And right beside it, a hole. The open pit is so wide that the old town sits at its edge like a model.",
-  "And right beside it, a hole.", "The open pit is so wide", "that the old town sits at its edge like a model.")
+L('now', 'a02', "Today it's a ghost town you can walk through. Tin cottages on red dirt. A tall timber headframe. A grand old pub.",
+  "Today it's a ghost town you can walk through.", "Tin cottages on red dirt.", "A tall timber headframe.", "A grand old pub.")
+L('now', 'a03', "And then there's the hole: an open pit, cut into the old mine's workings.",
+  "And then there's the hole:", "an open pit, cut into the old mine's workings.")
 L('now', 'a04', "Under the pit, the Gwalia mine is still working. In twenty nineteen, it reached sixteen hundred and sixty metres below the surface, the deepest trucking mine in the world.",
   "Under the pit, the Gwalia mine is still working.", "In 2019, it reached 1,660 metres below the surface,", "the deepest trucking mine in the world.")
 L('now', 'a05', "By the end of twenty twenty-six, the ABC was putting it at two kilometres down.",
