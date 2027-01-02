@@ -6,14 +6,15 @@ Works Town, Episode 6 (Gwalia). Rewind by the winder: each silent chapter card r
 ## Cold open · Twenty thousand shares
 
 
+**h00** In Western Australia, there's a ghost town whose name went bust for $800 million.
+**h00b** In 1963, almost everyone left in under three weeks. Forty years on, people were losing money on its name.
 **h01** On 18 August 2004, a man named Luca Margaretic bought twenty thousand shares in an Australian gold miner.
 **h02** They cost him $26,200.
 **h03** Before the month was out, administrators had taken over the company. It owed more than $800 million.
 **h04** Years later, the High Court of Australia looked back at that August, and said it plainly. At the time, the shares were worthless.
-**h05** He took his case all the way to that court. And he won a ruling that changed what shareholders can claim when a company goes under.
 **h06** The company was called Sons of Gwalia. It took that name from a gold mine in the outback of Western Australia.
-**h07** A town grew up around that mine, and took the name as well. By 2004, the town had been empty for forty years.
-**h08** But the mine never stopped going down. And somewhere in that hole is the answer to a strange question: how does a ghost town's name end up owing $800 million?
+**h07** The town beside that mine took the name too.
+**h08** The mine came back, and it's still going down. So how does a ghost town's name end up owing $800 million?
 **h09** To find it, we start at the bottom, and wind our way back up.
 **h10** This is Works Town.
 

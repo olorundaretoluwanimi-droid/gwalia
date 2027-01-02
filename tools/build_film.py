@@ -54,6 +54,8 @@ CHIP = {'now': ('NOW · THE DEEPEST HOLE', ''), 'y04': ('THE COMPANY', '2004'), 
 GW = 'Gwalia · photo 2018'
 S = {
  # ── cold open ──
+ 'h00': [(0, H('c_ghost1', 'A tin cottage, Gwalia · photo 2018', z=[1.0, 1.1])), (.55, H('c_ghost3', GW, z=[1.04, 1.12]))],
+ 'h00b': [(0, dict(type='leave', go=.1, trainAt=-.3, spread=1.6)), (.62, dict(type='cert', fAt=.1, fDur=2.0))],
  'h01': [(0, H('c_mine4', 'The Gwalia pit · photo 2018', z=[1.0, 1.12], items=[ST('18 AUGUST 2004', at=.3, x=1500, y=190, s=56)])),
          (.48, dict(type='cert', fAt=.1, fDur=2.4))],
  'h02': cont(items=[ST('$26,200', at=.1, x=1530, y=860, s=84, rot=-4)]),
@@ -61,7 +63,7 @@ S = {
  'h04': dict(type='cert', fAt=0, fDur=.01, items=[ST('WORTHLESS', at=-.72, x=960, y=520, s=130, rot=-12, c=RED, seed=3)]),
  'h05': TY(['SONS OF GWALIA', 'v MARGARETIC'], img='c_mine3', tag='HIGH COURT OF AUSTRALIA · [2007] HCA 1', hl=1, at=.2, step=.6),
  'h06': [(0, H('c_museum5', 'The Sons of Gwalia headframe, Gwalia Museum · photo 2018', z=[1.0, 1.1], fy=.3)), (.5, P('s_b1920136_1', 'Sons of Gwalia Gold Mine · 1901'))],
- 'h07': [(0, H('c_ghost3', 'Tin cottages, Gwalia · photo 2018', z=[1.0, 1.1])), (.5, H('c_ghost5', GW, z=[1.04, 1.12], items=[ST('EMPTY SINCE 1963', at=-.6, x=1480, y=190, s=56)]))],
+ 'h07': H('c_hf1', 'The Sons of Gwalia timber headframe · photo', z=[1.0, 1.1], fy=.25, items=[ST('EMPTY SINCE 1963', at=-.5, x=1480, y=190, s=56)]),
  'h08': [(0, H('c_mine1', 'The Gwalia pit beside the old town · photo 2018', z=[1.0, 1.1])), (.5, H('c_openpit', 'The Gwalia open pit', z=[1.0, 1.1], items=[ST('$800 MILLION?', at=-.55, x=1500, y=190, s=64)]))],
  'h09': WN(2026, 2004, wAt=1.0, wDur=3.0),
  'h10': cont(),   # "This is Works Town." said over the winder; no title clip (handoff, 31 Dec 2026)

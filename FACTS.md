@@ -86,9 +86,9 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 
 | Line | Claim | Source |
 |---|---|---|
-| h05, b10–b12, b14 | Margaretic took the case to the High Court and won; shareholders' misrepresentation claims rank with creditors; the case name | HCA, *Sons of Gwalia Ltd v Margaretic* [2007] HCA 1 |
-| h06–h07 | The company took the mine's name; the town took it too; town empty since the 1963 closure (41 years by 2004) | Deviations table (Shire of Leonora); row d01 |
-| h08 | The mine kept going deeper; debts over $800 million | Rows a04–a07, h03 |
+| b10–b12, b14 | Margaretic took the case to the High Court and won; shareholders' misrepresentation claims rank with creditors; the case name | HCA, *Sons of Gwalia Ltd v Margaretic* [2007] HCA 1 |
+| h06–h07 | The company took the mine's name; the town beside the mine took it too | Deviations table (Shire of Leonora); row d01 |
+| h08 | The mine closed in December 1963 and came back (reopened 1983); it is still going deeper, about 2 km down; debts over $800 million. **Rewritten 2 Jan 2027**: the old "never stopped going down" was wrong | Rows c01–c02, d01–d05, a05, h03 |
 | h09–h10 | Story device and channel line (no claim) | — |
 | a02 | Ghost town you can walk through: tin cottages, timber headframe, the State Hotel. **Reworded 31 Dec 2026**: "two-storey" dropped (no source checked) | Gwalia Museum; inHerit, *State Hotel (fmr)*; Wikipedia, *Gwalia, Western Australia* |
 | a03 | An open pit cut into the old workings. **Reworded 31 Dec 2026**: the old "the old town sits at its edge like a model" had no source | Wikipedia, *Gwalia, Western Australia* ("A superpit cut into the original workings"); *Gwalia Gold Mine* |
@@ -102,6 +102,16 @@ Every number and claim in the narration, with where it comes from. "Plan" = the 
 | e16 | His "enormous potential" words; the mine still digging | Rows e05, a05 |
 | z01, z05 | Summary of the film | Rows above |
 | z06 | The December 1963 trains | Row d07 |
+
+## Script handoff, 2 Jan 2027: new cold-open lines
+
+| Line | Claim | Source |
+|---|---|---|
+| h00 | A ghost town in Western Australia; the company named after it collapsed owing more than $800 million | Rows h03 and d01; Wikipedia, *Gwalia, Western Australia* |
+| h00b | Almost everyone (about 1,200 → 40) left in just under three weeks, December 1963; about forty years later (2004) shareholders were losing money on the Sons of Gwalia name | Shire of Leonora, *Brief History of Gwalia* (row d01); HCA [2007] HCA 1 (row h01–h02) |
+| h05 | CUT 2 Jan 2027 (b12 covers the ruling) | — |
+| e09 | Kept as written: it already has a row (SLWA records, above) | — |
+| e11 | Kept as written: "the state's first beer strike" is Australian Geographic's wording (row above) | — |
 
 ## Pronunciation (table)
 

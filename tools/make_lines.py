@@ -12,7 +12,11 @@ C, CARDS = [], {}
 def L(ch, i, spoken, *subs): C.append((ch, i, spoken, list(subs), V))
 def Q(ch, i, spoken, *subs, **card): C.append((ch, i, spoken, list(subs), V)); CARDS[i] = card
 
-# ── cold open: a share purchase ──
+# ── cold open: the ghost town, then a share purchase (reordered 2 Jan 2027, user's script handoff) ──
+L('hook', 'h00', "In Western Australia, there's a ghost town whose name went bust for eight hundred million dollars.",
+  "In Western Australia, there's a ghost town", "whose name went bust for $800 million.")
+L('hook', 'h00b', "In nineteen sixty-three, almost everyone left in under three weeks. Forty years on, people were losing money on its name.",
+  "In 1963, almost everyone left in under three weeks.", "Forty years on,", "people were losing money on its name.")
 L('hook', 'h01', "On the eighteenth of August, two thousand and four, a man named Luca Margaretic bought twenty thousand shares in an Australian gold miner.",
   "On 18 August 2004, a man named Luca Margaretic", "bought twenty thousand shares", "in an Australian gold miner.")
 L('hook', 'h02', "They cost him twenty-six thousand, two hundred dollars.",
@@ -21,14 +25,12 @@ L('hook', 'h03', "Before the month was out, administrators had taken over the co
   "Before the month was out,", "administrators had taken over the company.", "It owed more than $800 million.")
 L('hook', 'h04', "Years later, the High Court of Australia looked back at that August, and said it plainly. At the time, the shares were worthless.",
   "Years later, the High Court of Australia", "looked back at that August, and said it plainly.", "At the time, the shares were worthless.")
-L('hook', 'h05', "He took his case all the way to that court. And he won a ruling that changed what shareholders can claim when a company goes under.",
-  "He took his case all the way to that court.", "And he won a ruling that changed what shareholders can claim", "when a company goes under.")
 L('hook', 'h06', "The company was called Sons of Gwalia. It took that name from a gold mine in the outback of Western Australia.",
   "The company was called Sons of Gwalia.", "It took that name from a gold mine", "in the outback of Western Australia.")
-L('hook', 'h07', "A town grew up around that mine, and took the name as well. By two thousand and four, the town had been empty for forty years.",
-  "A town grew up around that mine, and took the name as well.", "By 2004, the town had been empty for forty years.")
-L('hook', 'h08', "But the mine never stopped going down. And somewhere in that hole is the answer to a strange question: how does a ghost town's name end up owing eight hundred million dollars?",
-  "But the mine never stopped going down.", "And somewhere in that hole is the answer to a strange question:", "how does a ghost town's name", "end up owing $800 million?")
+L('hook', 'h07', "The town beside that mine took the name too.",
+  "The town beside that mine took the name too.")
+L('hook', 'h08', "The mine came back, and it's still going down. So how does a ghost town's name end up owing eight hundred million dollars?",
+  "The mine came back, and it's still going down.", "So how does a ghost town's name", "end up owing $800 million?")
 L('hook', 'h09', "To find it, we start at the bottom, and wind our way back up.",
   "To find it, we start at the bottom,", "and wind our way back up.")
 L('hook', 'h10', "This is Works Town.", "This is Works Town.")

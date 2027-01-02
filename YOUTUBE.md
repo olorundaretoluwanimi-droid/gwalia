@@ -16,12 +16,12 @@ We acknowledge the Traditional Owners of the Leonora district, and pay our respe
 
 **Chapters**
 0:00 Twenty thousand shares
-1:17 Now: the deepest hole
-2:57 2004: gold sold before it was dug
-6:00 1981: the name comes back
-8:00 1963: three weeks
-9:45 1898: enormous potential
-12:15 Back down to now
+1:16 Now: the deepest hole
+2:56 2004: gold sold before it was dug
+5:59 1981: the name comes back
+7:59 1963: three weeks
+9:44 1898: enormous potential
+12:14 Back down to now
 
 **Sources**
 High Court of Australia, Sons of Gwalia Ltd v Margaretic; ING Investment Management LLC v Margaretic [2007] HCA 1 (31 January 2007) · Shire of Leonora: A Brief History of Gwalia and the Sons of Gwalia Mine; 1930–1963; A Brief History of Gwalia Museum · Gwalia Museum: Boom to Bust; History of the museum · Heritage Council of WA (inHerit): State Hotel (fmr) · ABC News: 20 Nov 2018 (Rhiannon Stevens); 22 Apr 2019 (Jarrod Lucas); 17 Sep 2022 and 25 Mar 2023 (Giulia Bertoglio); 5 Jul 2025 (Katrina Tap, Macey Turner); Goldfields briefing, 2 Dec 2026 · Stanford Magazine, "Into the Outback" (William Coughlin, 2000) · Australian Geographic, "A complete guide to Gwalia, WA" (Bruce Elder, 2023) · Genesis Minerals, Gwalia Operations · Wikipedia: Sons of Gwalia; Gwalia Gold Mine; Gwalia, Western Australia
@@ -38,8 +38,8 @@ Did your family live or work at Gwalia? Did they leave on the trains in December
 ## End screen and cards
 
 - End screen: Subscribe · Whyalla (Ep 5) · Best for viewer. Starts at 13:29 (end card; the film runs 13:47).
-- Card at 2:57 (the collapse): Whyalla, "A steel town's broken deal" (26).
-- Card at 8:00 (1963): Wittenoom, "Another WA town that emptied" (28).
+- Card at 2:56 (the collapse): Whyalla, "A steel town's broken deal" (26).
+- Card at 7:59 (1963): Wittenoom, "Another WA town that emptied" (28).
 
 ## Tags / search words
 

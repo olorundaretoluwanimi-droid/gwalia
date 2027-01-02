@@ -1,5 +1,26 @@
 [
  {
+  "id": "h00",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In Western Australia, there's a ghost town whose name went bust for eight hundred million dollars.",
+  "subs": [
+   "In Western Australia, there's a ghost town",
+   "whose name went bust for $800 million."
+  ]
+ },
+ {
+  "id": "h00b",
+  "chapter": "hook",
+  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
+  "text": "In nineteen sixty-three, almost everyone left in under three weeks. Forty years on, people were losing money on its name.",
+  "subs": [
+   "In 1963, almost everyone left in under three weeks.",
+   "Forty years on,",
+   "people were losing money on its name."
+  ]
+ },
+ {
   "id": "h01",
   "chapter": "hook",
   "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
@@ -42,17 +63,6 @@
   ]
  },
  {
-  "id": "h05",
-  "chapter": "hook",
-  "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
-  "text": "He took his case all the way to that court. And he won a ruling that changed what shareholders can claim when a company goes under.",
-  "subs": [
-   "He took his case all the way to that court.",
-   "And he won a ruling that changed what shareholders can claim",
-   "when a company goes under."
-  ]
- },
- {
   "id": "h06",
   "chapter": "hook",
   "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
@@ -67,21 +77,19 @@
   "id": "h07",
   "chapter": "hook",
   "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
-  "text": "A town grew up around that mine, and took the name as well. By two thousand and four, the town had been empty for forty years.",
+  "text": "The town beside that mine took the name too.",
   "subs": [
-   "A town grew up around that mine, and took the name as well.",
-   "By 2004, the town had been empty for forty years."
+   "The town beside that mine took the name too."
   ]
  },
  {
   "id": "h08",
   "chapter": "hook",
   "voice": "elevenlabs_nQrhhugoT2bDFBfb4NDd",
-  "text": "But the mine never stopped going down. And somewhere in that hole is the answer to a strange question: how does a ghost town's name end up owing eight hundred million dollars?",
+  "text": "The mine came back, and it's still going down. So how does a ghost town's name end up owing eight hundred million dollars?",
   "subs": [
-   "But the mine never stopped going down.",
-   "And somewhere in that hole is the answer to a strange question:",
-   "how does a ghost town's name",
+   "The mine came back, and it's still going down.",
+   "So how does a ghost town's name",
    "end up owing $800 million?"
   ]
  },
