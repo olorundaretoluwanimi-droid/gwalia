@@ -184,6 +184,7 @@ for l in L:
         c = l['card']; add(dict(type='vcard', q=c['q'], who=c['who'], role=c['role'], src=c['src'], img=VCARD_IMG.get(lid), va=VQ_LEAD, vd=d, line=lid), t)
         cues.append(dict(k='paper', t=round(t, 3))); voice.append(dict(id=lid, t=round(t + VQ_LEAD, 3), d=d, q=1)); t += VQ_LEAD + d + VQ_TAIL; continue
     vt = t
+    if lid == 'h10': continue   # no "This is Works Town." at all (user, 1 Jan 2027: Hershey v4 opening): the cold open ends on its own hook line, then the 2-s chapter 1 card
     sh = S.get(lid)
     if sh is None: raise SystemExit(f'no shot for {lid}')
     shots = sh if isinstance(sh, list) else [(0, sh)]
